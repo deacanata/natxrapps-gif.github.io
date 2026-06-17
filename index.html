@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>NatxRapps Media | Premium Financial Intelligence Portal</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <div class="brand-icon"><i class="fas fa-chart-line"></i></div>
+      <div class="brand-text">
+        <span class="brand-name">NatxRapps Media</span>
+        <span class="brand-tagline">Financial Intelligence</span>
+      </div>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#markets">Markets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="#charts">Charts</a></li>
+        <li class="nav-item"><a class="nav-link" href="#calendar">Calendar</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#membership">Plans</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn btn-gold btn-sm px-3" href="#membership">Join VIP</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== BREAKING NEWS TICKER ===== -->
+<div class="ticker-wrapper" id="home">
+  <div class="ticker-label"><i class="fas fa-bolt me-1"></i>BREAKING</div>
+  <div class="ticker-track-outer">
+    <div class="ticker-track" id="tickerTrack">
+      <span class="ticker-loading"><i class="fas fa-circle-notch fa-spin me-2"></i>Loading live news...</span>
+    </div>
+  </div>
+  <div class="ticker-refresh ms-auto">
+    <span id="tickerLastUpdate" class="ticker-time"></span>
+  </div>
+</div>
+
+<!-- ===== HERO CAROUSEL ===== -->
+<section class="hero-section">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+    </div>
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active hero-slide hero-slide-1">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-eyebrow">NatxRapps Media Headquarters</div>
+          <h1 class="hero-title">Where Capital<br><em>Meets Intelligence</em></h1>
+          <p class="hero-sub">Premium financial intelligence for institutional and private investors worldwide.</p>
+          <div class="hero-cta d-flex gap-3 flex-wrap flex-sm-row flex-column align-items-start align-items-sm-center">
+            <a href="#membership" class="btn btn-gold px-4 py-2">Join VIP <i class="fas fa-crown ms-2"></i></a>
+            <a href="#markets" class="btn btn-glass px-4 py-2">Market Analysis <i class="fas fa-chart-bar ms-2"></i></a>
+            <a href="#news" class="btn btn-outline-light px-4 py-2">Read News <i class="fas fa-newspaper ms-2"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="carousel-item hero-slide hero-slide-2">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-eyebrow">Luxury Corporate Lobby</div>
+          <h1 class="hero-title">Built for the<br><em>Sophisticated Investor</em></h1>
+          <p class="hero-sub">Real-time data, premium signals, and exclusive market insights — all in one platform.</p>
+          <div class="hero-cta d-flex gap-3 flex-wrap">
+            <a href="#membership" class="btn btn-gold px-4 py-2">Join VIP <i class="fas fa-crown ms-2"></i></a>
+            <a href="#markets" class="btn btn-glass px-4 py-2">Market Analysis <i class="fas fa-chart-bar ms-2"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="carousel-item hero-slide hero-slide-3">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-eyebrow">Trading Analysis Center</div>
+          <h1 class="hero-title">Real-Time Markets<br><em>At Your Fingertips</em></h1>
+          <p class="hero-sub">Advanced charting tools powered by TradingView with live feeds from global exchanges.</p>
+          <div class="hero-cta d-flex gap-3 flex-wrap">
+            <a href="#charts" class="btn btn-gold px-4 py-2">View Charts <i class="fas fa-chart-line ms-2"></i></a>
+            <a href="#news" class="btn btn-glass px-4 py-2">Read News <i class="fas fa-newspaper ms-2"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="carousel-item hero-slide hero-slide-4">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-eyebrow">Board Meeting Room</div>
+          <h1 class="hero-title">Strategic Financial<br><em>Decisions Start Here</em></h1>
+          <p class="hero-sub">From macro economics to micro-market signals — informed decisions begin with informed data.</p>
+          <div class="hero-cta d-flex gap-3 flex-wrap">
+            <a href="#membership" class="btn btn-gold px-4 py-2">Join VIP <i class="fas fa-crown ms-2"></i></a>
+            <a href="#calendar" class="btn btn-glass px-4 py-2">Economic Calendar <i class="fas fa-calendar ms-2"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 5 -->
+      <div class="carousel-item hero-slide hero-slide-5">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-eyebrow">Executive Director Office</div>
+          <h1 class="hero-title">Elite Access.<br><em>Unmatched Intelligence.</em></h1>
+          <p class="hero-sub">Join 10,000+ investors who trust NatfxJPMorgan for their daily market intelligence.</p>
+          <div class="hero-cta d-flex gap-3 flex-wrap">
+            <a href="#membership" class="btn btn-gold px-4 py-2">Join VIP <i class="fas fa-crown ms-2"></i></a>
+            <a href="#about" class="btn btn-glass px-4 py-2">About Us <i class="fas fa-building ms-2"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!-- ===== LIVE MARKET DATA (TradingView Ticker) ===== -->
+<section class="section-dark py-4" id="markets">
+  <div class="container-fluid px-3 px-md-4">
+    <div class="section-header-inline mb-3">
+      <span class="section-label"><i class="fas fa-signal me-1"></i>Live Markets</span>
+      <span class="live-dot"></span>
+    </div>
+    <!-- TradingView Ticker Tape -->
+    <div class="tradingview-widget-container mb-4">
+      <div class="tradingview-widget-container__widget"></div>
+      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+      {
+        "symbols": [
+          {"proName":"OANDA:XAUUSD","title":"Gold"},
+          {"proName":"OANDA:EURUSD","title":"EUR/USD"},
+          {"proName":"OANDA:GBPUSD","title":"GBP/USD"},
+          {"proName":"OANDA:USDJPY","title":"USD/JPY"},
+          {"proName":"BITSTAMP:BTCUSD","title":"BTC/USD"},
+          {"proName":"BITSTAMP:ETHUSD","title":"ETH/USD"},
+          {"proName":"NASDAQ:NDX","title":"NASDAQ"},
+          {"proName":"FOREXCOM:DJI","title":"DOW JONES"},
+          {"proName":"FOREXCOM:SPXUSD","title":"S&P 500"}
+        ],
+        "showSymbolLogo": true,
+        "isTransparent": true,
+        "displayMode": "adaptive",
+        "colorTheme": "dark",
+        "locale": "en"
+      }
+      </script>
+    </div>
+
+    <!-- TradingView Market Overview -->
+    <div class="row g-4" data-aos="fade-up">
+      <div class="col-12">
+        <div class="glass-card p-0 overflow-hidden">
+          <div class="card-header-bar px-4 py-3">
+            <h5 class="mb-0"><i class="fas fa-globe me-2 text-gold"></i>Market Overview</h5>
+          </div>
+          <div class="tradingview-widget-container" style="height:400px">
+            <div class="tradingview-widget-container__widget" style="height:100%"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js" async>
+            {
+              "colorTheme": "dark",
+              "dateRange": "12M",
+              "showChart": true,
+              "locale": "en",
+              "width": "100%",
+              "height": "400",
+              "largeChartUrl": "",
+              "isTransparent": true,
+              "showSymbolLogo": true,
+              "showFloatingTooltip": false,
+              "plotLineColorGrowing": "rgba(41, 98, 255, 1)",
+              "plotLineColorFalling": "rgba(255, 74, 104, 1)",
+              "gridLineColor": "rgba(240, 243, 250, 0)",
+              "scaleFontColor": "rgba(120, 123, 134, 1)",
+              "belowLineFillColorGrowing": "rgba(41, 98, 255, 0.12)",
+              "belowLineFillColorFalling": "rgba(255, 74, 104, 0.12)",
+              "symbolActiveColor": "rgba(41, 98, 255, 0.12)",
+              "tabs": [
+                {"title":"Forex","symbols":[{"s":"OANDA:EURUSD"},{"s":"OANDA:GBPUSD"},{"s":"OANDA:USDJPY"},{"s":"OANDA:AUDUSD"},{"s":"OANDA:USDCAD"},{"s":"OANDA:USDCHF"}],"originalTitle":"Forex"},
+                {"title":"Crypto","symbols":[{"s":"BITSTAMP:BTCUSD"},{"s":"BITSTAMP:ETHUSD"},{"s":"BINANCE:BNBUSDT"},{"s":"BINANCE:SOLUSDT"}],"originalTitle":"Crypto"},
+                {"title":"Stocks","symbols":[{"s":"NASDAQ:NDX"},{"s":"FOREXCOM:DJI"},{"s":"FOREXCOM:SPXUSD"},{"s":"NASDAQ:AAPL"},{"s":"NASDAQ:TSLA"}],"originalTitle":"Stocks"},
+                {"title":"Commodities","symbols":[{"s":"OANDA:XAUUSD"},{"s":"OANDA:XAGUSD"},{"s":"NYMEX:CL1!"},{"s":"NYMEX:NG1!"}],"originalTitle":"Commodities"}
+              ]
+            }
+            </script>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Movers + Forex Heatmap -->
+    <div class="row g-4 mt-2" data-aos="fade-up" data-aos-delay="100">
+      <div class="col-lg-6">
+        <div class="glass-card p-0 overflow-hidden h-100">
+          <div class="card-header-bar px-4 py-3">
+            <h5 class="mb-0"><i class="fas fa-fire me-2 text-gold"></i>Top Movers</h5>
+          </div>
+          <div class="tradingview-widget-container" style="height:400px">
+            <div class="tradingview-widget-container__widget" style="height:100%"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-hotlists.js" async>
+            {
+              "colorTheme": "dark",
+              "dateRange": "1D",
+              "exchange": "US",
+              "showChart": false,
+              "locale": "en",
+              "width": "100%",
+              "height": "400",
+              "isTransparent": true,
+              "showSymbolLogo": false,
+              "showFloatingTooltip": false,
+              "plotLineColorGrowing": "rgba(41, 98, 255, 1)",
+              "plotLineColorFalling": "rgba(255, 74, 104, 1)",
+              "gridLineColor": "rgba(240, 243, 250, 0)",
+              "scaleFontColor": "rgba(120, 123, 134, 1)",
+              "belowLineFillColorGrowing": "rgba(41, 98, 255, 0.12)",
+              "belowLineFillColorFalling": "rgba(255, 74, 104, 0.12)",
+              "symbolActiveColor": "rgba(41, 98, 255, 0.12)"
+            }
+            </script>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="glass-card p-0 overflow-hidden h-100">
+          <div class="card-header-bar px-4 py-3">
+            <h5 class="mb-0"><i class="fas fa-th me-2 text-gold"></i>Forex Heatmap</h5>
+          </div>
+          <div class="tradingview-widget-container" style="height:400px">
+            <div class="tradingview-widget-container__widget" style="height:100%"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-forex-heat-map.js" async>
+            {
+              "width": "100%",
+              "height": "400",
+              "currencies": ["EUR","USD","JPY","GBP","CHF","AUD","CAD","NZD"],
+              "isTransparent": true,
+              "colorTheme": "dark",
+              "locale": "en"
+            }
+            </script>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Market Sentiment -->
+    <div class="row g-4 mt-2" data-aos="fade-up" data-aos-delay="150">
+      <div class="col-12">
+        <div class="glass-card p-0 overflow-hidden">
+          <div class="card-header-bar px-4 py-3">
+            <h5 class="mb-0"><i class="fas fa-brain me-2 text-gold"></i>Market Sentiment</h5>
+          </div>
+          <div class="tradingview-widget-container" style="height:180px">
+            <div class="tradingview-widget-container__widget" style="height:100%"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
+            {
+              "width": "100%",
+              "height": "180",
+              "symbolsGroups": [
+                {
+                  "name": "Fear & Risk Gauges",
+                  "symbols": [
+                    {"name":"CBOE:VIX","displayName":"VIX Fear Index"},
+                    {"name":"TVC:DXY","displayName":"USD Index"},
+                    {"name":"OANDA:XAUUSD","displayName":"Gold (Safe Haven)"},
+                    {"name":"FOREXCOM:SPXUSD","displayName":"S&P 500"}
+                  ]
+                }
+              ],
+              "colorTheme": "dark",
+              "isTransparent": true,
+              "locale": "en"
+            }
+            </script>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ADVANCED CHART ===== -->
+<section class="section-darker py-5" id="charts">
+  <div class="container-fluid px-3 px-md-4">
+    <div class="text-center mb-4" data-aos="fade-up">
+      <span class="section-eyebrow">TradingView</span>
+      <h2 class="section-title">Advanced <em>Chart Analysis</em></h2>
+    </div>
+    <div class="glass-card p-0 overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+      <div class="tradingview-widget-container" style="height:600px">
+        <div id="tradingview_advanced" style="height:600px"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+        <script>
+          new TradingView.widget({
+            "width": "100%",
+            "height": 600,
+            "symbol": "OANDA:XAUUSD",
+            "interval": "D",
+            "timezone": "Asia/Jakarta",
+            "theme": "dark",
+            "style": "1",
+            "locale": "en",
+            "toolbar_bg": "#0a0e1a",
+            "enable_publishing": false,
+            "allow_symbol_change": true,
+            "container_id": "tradingview_advanced",
+            "studies": ["RSI@tv-basicstudies","MACD@tv-basicstudies"],
+            "hide_top_toolbar": false,
+            "hide_side_toolbar": false,
+            "withdateranges": true,
+            "save_image": true
+          });
+        </script>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ECONOMIC CALENDAR ===== -->
+<section class="section-dark py-5" id="calendar">
+  <div class="container-fluid px-3 px-md-4">
+    <div class="text-center mb-4" data-aos="fade-up">
+      <span class="section-eyebrow">Economic Events</span>
+      <h2 class="section-title">Economic <em>Calendar</em></h2>
+    </div>
+    <div class="glass-card p-0 overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+      <div class="tradingview-widget-container" style="height:600px">
+        <div class="tradingview-widget-container__widget" style="height:600px"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-events.js" async>
+        {
+          "colorTheme": "dark",
+          "isTransparent": true,
+          "width": "100%",
+          "height": "600",
+          "locale": "en",
+          "importanceFilter": "-1,0,1",
+          "currencyFilter": "USD,EUR,JPY,GBP,AUD,CAD,CHF,CNY,NZD"
+        }
+        </script>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWS SECTION ===== -->
+<section class="section-darker py-5" id="news">
+  <div class="container-fluid px-3 px-md-4">
+    <div class="d-flex flex-wrap align-items-center justify-content-between mb-4 gap-3" data-aos="fade-up">
+      <div>
+        <span class="section-eyebrow">Live Feed</span>
+        <h2 class="section-title mb-0">Market <em>Intelligence</em></h2>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <span class="live-dot"></span>
+        <span class="text-muted small" id="newsLastUpdate"></span>
+      </div>
+    </div>
+
+    <!-- Search + Filter -->
+    <div class="news-controls glass-card p-3 mb-4" data-aos="fade-up" data-aos-delay="50">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-5">
+          <div class="input-group">
+            <span class="input-group-text bg-transparent border-secondary text-gold">
+              <i class="fas fa-search"></i>
+            </span>
+            <input type="text" class="form-control bg-transparent border-secondary text-light" id="newsSearch" placeholder="Search news...">
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="category-filters d-flex flex-wrap gap-2">
+            <button class="btn btn-filter active" data-cat="all">All</button>
+            <button class="btn btn-filter" data-cat="forex">Forex</button>
+            <button class="btn btn-filter" data-cat="gold">Gold</button>
+            <button class="btn btn-filter" data-cat="crypto">Crypto</button>
+            <button class="btn btn-filter" data-cat="stocks">Stocks</button>
+            <button class="btn btn-filter" data-cat="economy">Economy</button>
+          </div>
+        </div>
+        <div class="col-md-2 text-end">
+          <button class="btn btn-outline-gold btn-sm" id="refreshNewsBtn" onclick="refreshAllNews()">
+            <i class="fas fa-sync-alt me-1"></i>Refresh
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- News Grid -->
+    <div class="row g-4" id="newsGrid" data-aos="fade-up" data-aos-delay="100">
+      <!-- Populated by JS -->
+      <div class="col-12 text-center py-5" id="newsSpinner">
+        <div class="spinner-border text-gold" role="status"></div>
+        <p class="mt-3 text-muted">Fetching live market intelligence...</p>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="d-flex justify-content-center mt-4" id="newsPagination"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section-dark py-5" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <span class="section-eyebrow">Who We Are</span>
+        <h2 class="section-title">About <em>NatxRapps Media</em></h2>
+        <p class="text-secondary lh-lg mb-4">NatxRapps Media is a premium financial intelligence portal providing real-time market news, investment analysis, global market data, and trading education for investors worldwide. We bridge institutional-grade insights with individual investor accessibility.</p>
+        <p class="text-secondary lh-lg mb-4">Our platform aggregates live data from the world's leading financial sources — giving you the edge you need in today's fast-moving markets.</p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#membership" class="btn btn-gold px-4">Join Our Community</a>
+          <a href="#markets" class="btn btn-outline-gold px-4">Explore Markets</a>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+        <div class="row g-3">
+          <div class="col-6">
+            <div class="stat-card glass-card p-4 text-center">
+              <div class="stat-number" data-target="10000">0</div>
+              <div class="stat-label">Clients Worldwide</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stat-card glass-card p-4 text-center">
+              <div class="stat-number" data-target="50">0</div>
+              <div class="stat-label">Countries Served</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stat-card glass-card p-4 text-center">
+              <div class="stat-number stat-prefix" data-target="100">0</div>
+              <div class="stat-label">Trading Volume (M+)</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stat-card glass-card p-4 text-center">
+              <div class="stat-number stat-percent" data-target="99">0</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEMBERSHIP ===== -->
+<section class="section-darker py-5" id="membership">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-eyebrow">Pricing Plans</span>
+      <h2 class="section-title">Premium <em>Membership</em></h2>
+      <p class="text-secondary">Choose the plan that matches your ambition</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <!-- Free -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="pricing-card glass-card p-4 h-100">
+          <div class="pricing-tier">FREE</div>
+          <div class="pricing-price">$0<span>/mo</span></div>
+          <p class="text-secondary mb-4">Start your financial intelligence journey</p>
+          <ul class="pricing-features list-unstyled">
+            <li><i class="fas fa-check text-gold me-2"></i>Live News Access</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Basic Market Overview</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Economic Calendar</li>
+            <li class="text-muted"><i class="fas fa-times me-2"></i>Premium Signals</li>
+            <li class="text-muted"><i class="fas fa-times me-2"></i>Market Analysis</li>
+            <li class="text-muted"><i class="fas fa-times me-2"></i>VIP Community</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-light w-100 mt-auto">Get Started</a>
+        </div>
+      </div>
+      <!-- Pro -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="pricing-card glass-card p-4 h-100 pricing-popular">
+          <div class="pricing-badge">POPULAR</div>
+          <div class="pricing-tier">PRO</div>
+          <div class="pricing-price">$49<span>/mo</span></div>
+          <p class="text-secondary mb-4">For active traders seeking an edge</p>
+          <ul class="pricing-features list-unstyled">
+            <li><i class="fas fa-check text-gold me-2"></i>Everything in Free</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Advanced Market Analysis</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Premium Trading Signals</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Priority Support</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Weekly Reports</li>
+            <li class="text-muted"><i class="fas fa-times me-2"></i>VIP Mentoring</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold w-100 mt-auto">Go Pro</a>
+        </div>
+      </div>
+      <!-- VIP -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="pricing-card glass-card p-4 h-100 pricing-vip">
+          <div class="pricing-tier">VIP <i class="fas fa-crown text-gold ms-1"></i></div>
+          <div class="pricing-price">$149<span>/mo</span></div>
+          <p class="text-secondary mb-4">Institutional-grade access for serious investors</p>
+          <ul class="pricing-features list-unstyled">
+            <li><i class="fas fa-check text-gold me-2"></i>Everything in Pro</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Exclusive VIP Signals</li>
+            <li><i class="fas fa-check text-gold me-2"></i>1-on-1 Mentoring Sessions</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Private VIP Community</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Custom Trade Alerts</li>
+            <li><i class="fas fa-check text-gold me-2"></i>Direct Analyst Access</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold w-100 mt-auto">Join VIP</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section-dark py-5" id="contact">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-eyebrow">Get In Touch</span>
+      <h2 class="section-title">Contact <em>Us</em></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="glass-card p-4 h-100">
+          <h5 class="text-gold mb-4"><i class="fas fa-address-book me-2"></i>Contact Information</h5>
+          <div class="contact-info-item mb-3">
+            <i class="fas fa-envelope text-gold me-3"></i>
+            <div>
+              <div class="small text-muted">Email</div>
+              <a href="mailto:nataliotradepreneur.com" class="text-light">nataliotradepreneur.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item mb-3">
+            <i class="fab fa-whatsapp text-gold me-3" style="font-size:1.2rem"></i>
+            <div>
+              <div class="small text-muted">WhatsApp</div>
+              <a href="https://wa.me/1234567890" target="_blank" class="text-light">+1 (234) 567-890</a>
+            </div>
+          </div>
+          <div class="contact-info-item mb-4">
+            <i class="fas fa-map-marker-alt text-gold me-3"></i>
+            <div>
+              <div class="small text-muted">Headquarters</div>
+              <span class="text-light">383 Madison Ave, New York, NY 10017</span>
+            </div>
+          </div>
+          <a href="https://wa.me/+62 857-2604-4607" target="_blank" class="btn btn-whatsapp w-100 mb-3">
+            <i class="fab fa-whatsapp me-2"></i>Chat on WhatsApp
+          </a>
+          <!-- Google Maps Embed -->
+          <div class="rounded overflow-hidden mt-3" style="height:200px">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412648718453!2d-73.97889368428762!3d40.75727147932701!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258f9a5e5c5a7%3A0x2a3c7c47b73e45a8!2s383%20Madison%20Ave%2C%20New%20York%2C%20NY%2010017!5e0!3m2!1sen!2sus!4v1690000000000!5m2!1sen!2sus"
+              width="100%" height="200" style="border:0;filter:invert(0.9) hue-rotate(180deg)" allowfullscreen loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+        <div class="glass-card p-4">
+          <h5 class="text-gold mb-4"><i class="fas fa-paper-plane me-2"></i>Send a Message</h5>
+          <div id="contactForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label text-secondary small">Full Name</label>
+                <input type="text" class="form-control contact-input" id="cfName" placeholder="John Doe">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label text-secondary small">Email Address</label>
+                <input type="email" class="form-control contact-input" id="cfEmail" placeholder="john@email.com">
+              </div>
+              <div class="col-12">
+                <label class="form-label text-secondary small">Subject</label>
+                <input type="text" class="form-control contact-input" id="cfSubject" placeholder="VIP Membership Inquiry">
+              </div>
+              <div class="col-12">
+                <label class="form-label text-secondary small">Message</label>
+                <textarea class="form-control contact-input" id="cfMessage" rows="5" placeholder="Tell us how we can help you..."></textarea>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-gold px-5" onclick="submitContact()">
+                  Send Message <i class="fas fa-paper-plane ms-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div id="contactSuccess" class="d-none text-center py-4">
+            <i class="fas fa-check-circle text-gold fa-3x mb-3"></i>
+            <h5 class="text-light">Message Sent!</h5>
+            <p class="text-muted">We'll get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <div class="brand-icon brand-icon-sm"><i class="fas fa-chart-line"></i></div>
+          <span class="brand-name fs-5">NatxRapps Media</span>
+        </div>
+        <p class="text-secondary small lh-lg">Empowering Financial Growth Through Innovation. Your trusted source for real-time market intelligence.</p>
+        <div class="social-links mt-3 d-flex gap-2">
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-telegram-plane"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#markets">Markets</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#charts">Charts</a></li>
+          <li><a href="#calendar">Calendar</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h6 class="footer-heading">Services</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#membership">Free Plan</a></li>
+          <li><a href="#membership">Pro Plan</a></li>
+          <li><a href="#membership">VIP Membership</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-4">
+        <h6 class="footer-heading">Market Hours</h6>
+        <div class="market-hours">
+          <div class="d-flex justify-content-between small mb-1">
+            <span class="text-secondary">New York (NYSE)</span>
+            <span class="text-light">09:30 – 16:00 ET</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-1">
+            <span class="text-secondary">London (LSE)</span>
+            <span class="text-light">08:00 – 16:30 GMT</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-1">
+            <span class="text-secondary">Tokyo (TSE)</span>
+            <span class="text-light">09:00 – 15:30 JST</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-1">
+            <span class="text-secondary">Forex (Global)</span>
+            <span class="text-gold">24/5 Open</span>
+          </div>
+          <div class="d-flex justify-content-between small">
+            <span class="text-secondary">Crypto (Global)</span>
+            <span class="text-gold">24/7 Open</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider mt-4 mb-3" />
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <p class="text-secondary small mb-0">© 2026 NatxRapps Media. All rights reserved.</p>
+      <p class="text-secondary small mb-0">Data provided for informational purposes only. Not financial advice.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
